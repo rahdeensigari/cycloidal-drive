@@ -344,3 +344,17 @@ After doing that, I exported all of the printed parts as a zip file and also put
 **REVIEWER NOTE:** My submission got flagged as a fail because of a lack of CAD, I tried uploading the full STEP file but it was too big. The CAD is in the README, I linked directly to the Onshape document with export permissions on. Thank you!
 
 **Total Time Spent: 1.06 Hours**
+
+# December 2 - Manufacturing
+
+As a lot of the parts start to come in, I've been printing out everything that needs to be printed. For pretty much every print I'm using 5 walls and 30% gyroid infill, except for the cycloids themselves which are 10 walls. Everything that is actually transmitting torque or needs to be dimensionally accurate is printed from PETG-CF, while everything else is either PETG or PLA. Additionally, for the bottom inner pin disk and the first eccentric shaft segment I had to pause mid print to put in the nuts, but other than that there's nothing really notable to mention.
+
+I am going to include a couple photos of the parts that I printed here, these will updated in future days as well:
+
+<img width="4080" height="3072" alt="image" src="https://github.com/user-attachments/assets/8837a9d0-cba0-42ae-a5f7-d0a48465d174" />
+<img width="4080" height="3072" alt="image" src="https://github.com/user-attachments/assets/d6bd9887-9c1d-4e1a-9370-ea01a4a8ad8d" />
+<img width="4080" height="3072" alt="image" src="https://github.com/user-attachments/assets/3bc03339-0cc2-465e-9b07-e4bf12d397a7" />
+
+(Time is an estimate of the time spent slicing and overlooking the prints)
+
+**Total Time Spent: 0.5 Hours**
