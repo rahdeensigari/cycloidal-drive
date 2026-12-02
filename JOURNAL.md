@@ -351,9 +351,9 @@ As a lot of the parts start to come in, I've been printing out everything that n
 
 I am going to include a couple photos of the parts that I printed here, these will updated in future days as well:
 
-<img width="4080" height="3072" alt="image" src="https://github.com/user-attachments/assets/8837a9d0-cba0-42ae-a5f7-d0a48465d174" />
+<img width="1248" height="665" alt="image" src="https://github.com/user-attachments/assets/275d9ba9-c7e9-4826-92ae-3acb704a3ef4" />
 <img width="4080" height="3072" alt="image" src="https://github.com/user-attachments/assets/d6bd9887-9c1d-4e1a-9370-ea01a4a8ad8d" />
-<img width="4080" height="3072" alt="image" src="https://github.com/user-attachments/assets/3bc03339-0cc2-465e-9b07-e4bf12d397a7" />
+<img width="581" height="675" alt="image" src="https://github.com/user-attachments/assets/3e871689-0bfe-459c-b8d6-75b5c95deede" />
 
 (Time is an estimate of the time spent slicing and overlooking the prints)
 
