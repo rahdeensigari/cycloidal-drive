@@ -354,6 +354,15 @@ I am going to include a couple photos of the parts that I printed here, these wi
 <img width="1248" height="665" alt="image" src="https://github.com/user-attachments/assets/275d9ba9-c7e9-4826-92ae-3acb704a3ef4" />
 <img width="4080" height="3072" alt="image" src="https://github.com/user-attachments/assets/d6bd9887-9c1d-4e1a-9370-ea01a4a8ad8d" />
 <img width="581" height="675" alt="image" src="https://github.com/user-attachments/assets/3e871689-0bfe-459c-b8d6-75b5c95deede" />
+<img width="4080" height="3072" alt="image" src="https://github.com/user-attachments/assets/3c381c41-43ae-46a0-9538-e6c09e964d7a" />
+<img width="4080" height="3072" alt="image" src="https://github.com/user-attachments/assets/d8ad4f44-953b-4169-927d-994bde7f102d" />
+
+I also disassembled one of my old actuators and mounted the motor onto the motor base. By doing this I did find a problem, I had assumed before that I would get a new motor, but I didn't have enough money to resulting in me having to repurpose a motor from another project. Since I did this, the changes I made in the encoder mount weren't reflected to the actual physical motor as the motor I'm using has an old design glued on. Due to this, I reverted the encoder mount in the CAD to the one being used and spaced the ODrive a bit further out to ensure I still get a 1mm air gap between the encoder and the magnet:
+
+<img width="1833" height="463" alt="image" src="https://github.com/user-attachments/assets/492f228c-f7f6-4eaf-8811-c21d92f0ffc8" />
+<img width="4080" height="3072" alt="image" src="https://github.com/user-attachments/assets/e14e6b27-7fc7-4252-bb82-2235e489f99b" />
+
+I was going to add the heatset inserts too but I'm lending my soldering iron to someone so I can't do that today. Shouldn't really be too big of a deal though.
 
 (Time is an estimate of the time spent slicing and overlooking the prints)
 
