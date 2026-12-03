@@ -355,8 +355,7 @@ I am going to include a couple photos of the parts that I printed here, these wi
 <img width="4080" height="3072" alt="image" src="https://github.com/user-attachments/assets/d6bd9887-9c1d-4e1a-9370-ea01a4a8ad8d" />
 <img width="581" height="675" alt="image" src="https://github.com/user-attachments/assets/3e871689-0bfe-459c-b8d6-75b5c95deede" />
 <img width="4080" height="3072" alt="image" src="https://github.com/user-attachments/assets/3c381c41-43ae-46a0-9538-e6c09e964d7a" />
-<img width="3072" height="4080" alt="image" src="https://github.com/user-attachments/assets/ce15d885-9c6e-4d1f-8439-794da0844ab8" />
-
+<img width="4080" height="3072" alt="image" src="https://github.com/user-attachments/assets/6ea01b4a-8753-4737-880c-2a15548b0b12" />
 
 I also disassembled one of my old actuators and mounted the motor onto the motor base. By doing this I did find a problem, I had assumed before that I would get a new motor, but I didn't have enough money to resulting in me having to repurpose a motor from another project. Since I did this, the changes I made in the encoder mount weren't reflected to the actual physical motor as the motor I'm using has an old design glued on. Due to this, I reverted the encoder mount in the CAD to the one being used and spaced the ODrive a bit further out to ensure I still get a 1mm air gap between the encoder and the magnet:
 
