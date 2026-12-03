@@ -364,6 +364,10 @@ I also disassembled one of my old actuators and mounted the motor onto the motor
 
 I was going to add the heatset inserts too but I'm lending my soldering iron to someone so I can't do that today. Shouldn't really be too big of a deal though.
 
+I also made a mistake and didn't include a bolt in the BOM, so I added it. Coincidentally, that bolt is currently too short to work as intended, which means I'm going to have to change the design. I have something in mind but I'll implement it another day:
+
+<img width="842" height="539" alt="image" src="https://github.com/user-attachments/assets/a9a4bc42-a573-41de-a739-60b514d6fd93" />
+
 (Time is an estimate of the time spent slicing and overlooking the prints)
 
 **Total Time Spent: 0.5 Hours**
