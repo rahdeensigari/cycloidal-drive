@@ -371,3 +371,15 @@ I also made a mistake and didn't include a bolt in the BOM, so I added it. Coinc
 (Time is an estimate of the time spent slicing and overlooking the prints)
 
 **Total Time Spent: 0.5 Hours**
+
+# December 3-4 - Assembled Outer Pins and Printed Changed Parts
+
+I spent a lot of time on the third assembling the outer pins. To do this, I started with the dowel pins. I actually got the clearance on these holes right, so to get them in I had to use my robotics team's arbor press. The rest of the assembly after that was pretty straightforward, I just had to press in the spacers and insert the bearings and shims. I could not completely finish the assembly because I accidently ordered the wrong quantity of bearings, but it's pretty easy to finish after. I also tested it with the cycloid I printed and everything moves smoothly:
+
+<img width="3072" height="4080" alt="image" src="https://github.com/user-attachments/assets/5affc811-4c3c-46df-a5f7-333320e5d066" />
+
+A small change I made after that was to increase the clearance on the top outer housing for the dowel pins. Before it was the same clearance as the holes that I had to use the arbor press to get the pins into, which is not what I had desired. I just increased the clearance to 0.5mm and made the holes slightly taller as well:
+
+<img width="1920" height="1440" alt="image" src="https://github.com/user-attachments/assets/a80a2787-7275-4c67-995b-95c7cbe5b16a" />
+
+**Total Time Spent: 0.63 Hours**
