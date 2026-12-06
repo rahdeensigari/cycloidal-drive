@@ -383,3 +383,21 @@ A small change I made after that was to increase the clearance on the top outer 
 <img width="1920" height="1440" alt="image" src="https://github.com/user-attachments/assets/a80a2787-7275-4c67-995b-95c7cbe5b16a" />
 
 **Total Time Spent: 0.63 Hours**
+
+# December 5 - CAD Changes and More Assembly
+
+If you remember the problem for an earlier journal where one of the bolts were too short, I start today by fixing that. I kind of struggled to think of a way to do this, but then I remembered that I had some old philips head M3 bolts that I were long that I can use instead. I changed the hole to be a counterbore instead of a countersink which allows for the buttonhead to fit nicely. I also updated this in the BOM:
+
+<img width="743" height="338" alt="image" src="https://github.com/user-attachments/assets/5d194ba4-b0f0-4106-b90f-b0df7c50ed61" />
+
+I also got a lot of bearings today, so I could finish assembling the outer pins:
+
+<img width="1920" height="1440" alt="image" src="https://github.com/user-attachments/assets/7d635fc7-3a5a-4747-9932-9032affbeb8f" />
+
+I also removed the clearance from the top segment of the output shaft, the inner diameter of the bearing was too large and wasn't retained properly:
+
+<img width="1130" height="750" alt="image" src="https://github.com/user-attachments/assets/cf52caf0-cb61-4777-bc51-6099873c996c" />
+
+Update: I completely take back the thing I was talking about earlier with the short bolts, the bolts that I found were the wrong thread pitch. I found some cheap M3 x 16mm flat head bolts so I'm just going to revert back to the countersunk design and use those instead. The BOM has been updated accordingly.
+
+**Total Time Spent: 1 Hour*
