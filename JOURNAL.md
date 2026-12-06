@@ -400,4 +400,4 @@ I also removed the clearance from the top segment of the output shaft, the inner
 
 Update: I completely take back the thing I was talking about earlier with the short bolts, the bolts that I found were the wrong thread pitch. I found some cheap M3 x 16mm flat head bolts so I'm just going to revert back to the countersunk design and use those instead. The BOM has been updated accordingly.
 
-**Total Time Spent: 1 Hour*
+**Total Time Spent: 1 Hour**
