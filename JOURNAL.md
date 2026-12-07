@@ -401,3 +401,27 @@ I also removed the clearance from the top segment of the output shaft, the inner
 Update: I completely take back the thing I was talking about earlier with the short bolts, the bolts that I found were the wrong thread pitch. I found some cheap M3 x 16mm flat head bolts so I'm just going to revert back to the countersunk design and use those instead. The BOM has been updated accordingly.
 
 **Total Time Spent: 1 Hour**
+
+# December 6 - Heatsets
+
+I finally got my soldering iron back so I can actually heatset these parts now. I have some aluminum m3 heatsets from old projects that I'm going to use for this. Technically aluminum isn't ideal, but it's perfectly fine for this application. I first started by heatseting the PETG output disk:
+
+<img width="3072" height="4080" alt="image" src="https://github.com/user-attachments/assets/792d8a76-cd09-4b81-be7a-401667a815fd" />
+
+Then I tried to heatset the motor base mount, but while I was getting the second to last insert in I was distracted and my hand slipped, which caused the insert to go into the wrong position:
+
+<img width="1440" height="1920" alt="image" src="https://github.com/user-attachments/assets/dcd9c1cf-d976-4c6b-93d9-89b156e2db5f" />
+
+I tried fixing this, there is no way to take it out without damaging the part, which means that I unfortunately have to completely reprint this. However, after I reprinted it, I noticed that one of the corners was warped and didn't fully let the M5 nut be seated properly:
+
+<img width="1440" height="1920" alt="image" src="https://github.com/user-attachments/assets/9d2a3540-5737-4b40-bba3-b0aea94554a6" />
+
+I tried to fix this by sanding the cutout and pressing the nut in with a clamp, but nothing worked. Eventually, I decided to just use the old mount but mount the ODrive with two bolts instead of four. I tested it and it seems to hold up fine:
+
+<img width="1920" height="1440" alt="image" src="https://github.com/user-attachments/assets/bacff5b1-f3e7-4dde-aeb0-27cb54aeff7d" />
+
+I also tested the motor with the ODrive attached and it works beatifully.
+
+I also need to reprint both the cycloids as well as the top output segment, as the cycloids also have too much clearance and even with clearance removed, the inner output bearing is still too lose in the top output segment. To fix this, I'm going to try an interference fit on all the parts I mentioned. I will have to print this tomorrow as I have other parts being printed right now.
+
+**Total Time Spent: 1.07  Hours**
