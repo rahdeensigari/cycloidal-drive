@@ -420,8 +420,45 @@ I tried to fix this by sanding the cutout and pressing the nut in with a clamp, 
 
 <img width="1920" height="1440" alt="image" src="https://github.com/user-attachments/assets/bacff5b1-f3e7-4dde-aeb0-27cb54aeff7d" />
 
-I also tested the motor with the ODrive attached and it works beatifully.
+I also tested the motor with the ODrive attached and it works beautifully.
 
 I also need to reprint both the cycloids as well as the top output segment, as the cycloids also have too much clearance and even with clearance removed, the inner output bearing is still too lose in the top output segment. To fix this, I'm going to try an interference fit on all the parts I mentioned. I will have to print this tomorrow as I have other parts being printed right now.
 
-**Total Time Spent: 1.07  Hours**
+**Total Time Spent: 1.07 Hours**
+
+# December 13 - Assembly
+
+All the parts came, which means that I can start the final assembly of the actuator. I also want to mention that I reprinted all of the parts in the last journal above either an exact or interference fit. I have also been assembling different subassemblies together as parts came, but I want to just disassemble as much as I can and start from the start again to make sure that I do everything correctly. Here are all of the parts and subassemblies so far:
+
+<img width="3577" height="1965" alt="image" src="https://github.com/user-attachments/assets/2d6aeef1-4526-4409-84e5-bfbcdb42067e" />
+
+I'm going to just add photos of here of all the steps of the assembly with brief comments in between.
+
+I first started by attaching the lower inner pin mount to the motor. The top flange is retaining the bearing and countersunk bolts attach it to the motor:
+
+<img width="1440" height="1920" alt="image" src="https://github.com/user-attachments/assets/f9c70071-4288-4f78-8090-322857bd3536" />
+
+Also added the inner pin bearings:
+
+<img width="1440" height="1920" alt="image" src="https://github.com/user-attachments/assets/ff2cd6bd-d7f7-4171-bc9c-c2341310ca8a" />
+
+Added the outer pins (for the bottom cycloid) and added both cycloids in place:
+
+<img width="1440" height="1920" alt="image" src="https://github.com/user-attachments/assets/a915418b-fe2f-48df-a50a-cf7c67a38762" />
+
+Added top inner pin bearings:
+
+<img width="1440" height="1920" alt="image" src="https://github.com/user-attachments/assets/f722e22c-22a6-4310-89f0-a901a77c1167" />
+
+Now it is time for the hard part, which is getting the output disk on. The main problem with this was the top inner pin bearings were free to move without a bolt inside, and having to align 8 bolts with 8 different holes to get the output disk on was an almost impossible task. I tried a lot of different ways to solve this, such as taping the bearings down onto the bolts then removing the tape later:
+
+<img width="3072" height="4080" alt="image" src="https://github.com/user-attachments/assets/d9e8ca9c-951e-4e8f-8353-65f16fc75bfd" />
+
+However, what I found worked the best was by putting in the top bearings in by hand as best aligned as possible, putting the output disk on without bolts, then carefully feeding the bolts through. Doing as such allowed for the bearings to be aligned perfectly. After that, and after tightening the outer bolts, I completed the entire assembly:
+
+<img width="3072" height="4080" alt="image" src="https://github.com/user-attachments/assets/9d3b188b-405e-43a1-83b9-44322a706e86" />
+<img width="3072" height="4080" alt="image" src="https://github.com/user-attachments/assets/766e9b62-5b08-4bed-a28f-2cd237dc4a90" />
+
+Something interesting that I found was that if I torqued the top output bolts too much, there is too much friction on the entire assembly and it cannot rotate as well. I fixed this by simply loosening these bolts a little bit. With that, the actuator worked perfectly when I tested it as well.
+
+**Total Time Spent: 2.64 Hours**
