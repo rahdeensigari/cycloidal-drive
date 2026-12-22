@@ -8,6 +8,28 @@ If you are interested in building this yourself, refer to the CAD and BOM below.
 
 # [CAD](https://cad.onshape.com/documents/d2bbe7ba0fc76ce29389e5ce/w/552089f0c1384d16abc18e5c/e/3f6ea8d5d52479733501d698?renderMode=0&uiState=6b087df19cdc5287dbca7edd)
 
+# Assembly
+
+Refer to the CAD to make sure everything is accurate, this is a basic outline of the order of which everything should be assembled. This is assuming all of the parts have been manufacturing already, remember to add heat-set inserts where appropriate and add the trapped nuts in the places where they are demanded:
+
+1. Glue the diametric magnet to its mount then glue it (CA works fine) to the bottom shaft of the motor.
+2. Bolt the motor into the mount, then bolt in the ODrive (remember the spacers) as well as the cover.
+3. Bolt the inner pin bearing retention assembly as well as the bottom inner pin carriage into the motor:
+<img width="627" height="565" alt="image" src="https://github.com/user-attachments/assets/2304eda5-2cb9-45d0-9453-4fa5e089831d" />
+4. Add the bottom set of inner roller bearings:
+<img width="1440" height="1920" alt="image" src="https://github.com/user-attachments/assets/30779678-a955-4f6d-a79d-cb0ccfb49f26" />
+5. Assemble the outer pins. To do so, use an arbor press or something similar to press the dowel pins into the correct holes, then situate the bearings on the pins (I would recommend waiting before adding the top set, the photo has all the bearings on):
+<img width="522" height="461" alt="image" src="https://github.com/user-attachments/assets/7cd5056e-c33e-48c5-a252-cf5df73f1190" />
+6. Assemble the cycloidal disks onto their shafts, then, with the outer pin assembly situated in place, gently slide the cycloidal disk assembly in. I also used the bolts for the inner pins to help keep everything lined up:
+<img width="420" height="432" alt="image" src="https://github.com/user-attachments/assets/65d59d5b-2566-4f45-ae1c-91b06ef71233" />
+7. Add the top inner pin bearings, use the bolts to line them up for now. Also add the remaining bearings for the outer pins (don't forget the spacers at the top!).
+8. Add the top eccentric shaft piece and the inner output bearing, then tighten the two bolts that hold the shaft together.
+9. Assemble the output, add the output bearing the the top shield of the actuator then press the actual output disk in.
+10. This is the hard part, take the bolts that were being used to keep the inner pin bearings aligned, then place them in the output disk. Then, make sure the top inner pin bearings are still aligned and very gently put together the output assembly. All the bolts for the inner pins should align with the bearings and be able to be torqued.
+11. Tighten the outer M5 bolts retaining everything together, slide the nuts into the profiles at the bottom of the motor mount to do so.
+12. Gently torque the inner pin bolts, do not tighten them completely.
+13. Assembly complete!
+
 # BOM
 
 |Part Name                                                |Quantity|Unit Price (USD, verified listing or benchmark)|Extended Price for Required Quantity (USD)|Purchase Link                                                                                                                                                                                                                                                                                                                                                       |
